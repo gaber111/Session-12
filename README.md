@@ -6,6 +6,10 @@ Session 12: practise CSS transforms, transitions and keyframe animations on the 
 
 A demo page that takes the reference image and animates it: 2D transforms (translate, scale, rotate, skew), smooth transitions on hover, and a keyframe animation loop. Each example is labelled so the effect can be compared side by side.
 
+## Screenshot
+
+![Session 12 page](screenshot.jpg)
+
 ## Tech used
 
 HTML5, CSS3 (transform, transition, @keyframes).
